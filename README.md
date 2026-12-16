@@ -1,1 +1,1 @@
-<img src="./banner.svg" width="100%" alt="Jasmin Mustafić"/>
+<img src="./banner.png" width="100%" alt="Jasmin Mustafić"/>
